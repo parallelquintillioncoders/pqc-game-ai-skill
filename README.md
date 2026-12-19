@@ -1,12 +1,15 @@
 # PQC Game AI Skills
 
-A growing collection of reusable AI agent skills for game design, puzzle construction, procedural generation, game mechanics, validation, and educational experiences.
+A growing collection of reusable AI agent skills for game design, puzzle construction, procedural generation, game mechanics, original visual assets, validation, and educational experiences.
 
 ## Repository structure
 
     pqc-game-ai-skill/
     ├── README.md
     └── skills/
+        ├── original-game-characters-and-royalty-free-assets/
+        │   ├── README.md
+        │   └── SKILL.md
         └── professional-maze-construction-and-design/
             ├── README.md
             └── SKILL.md
@@ -15,6 +18,7 @@ A growing collection of reusable AI agent skills for game design, puzzle constru
 
 | Skill | Description | Status |
 |---|---|---|
+| [Original Game Characters & Royalty-Free Assets](skills/original-game-characters-and-royalty-free-assets/) | Design original characters, animals, creatures, props, environments, and game asset packs with licensing and provenance checks. | v1.0.0 |
 | [Professional Maze Construction & Design](skills/professional-maze-construction-and-design/) | Construct, generate, analyze, solve, validate, and render mazes using graph theory and procedural algorithms. | v1.0.0 |
 
 ## Using a skill
@@ -38,8 +42,8 @@ Use descriptive, lowercase, hyphen-separated directory names.
 ## Quality principles
 
 - Prefer verifiable methods over unsupported claims.
-- Separate generation from validation and rendering.
-- Document assumptions, limitations, and dependencies.
+- Separate creation from validation and rendering.
+- Document assumptions, limitations, provenance, and dependencies.
 - Include examples and acceptance checks where practical.
 - Keep skills modular and reusable across AI agents.
 
